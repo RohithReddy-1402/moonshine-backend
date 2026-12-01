@@ -1,0 +1,655 @@
+{
+  "categories": [
+    {
+      "id": "candles",
+      "name": "Candles",
+      "slug": "candles",
+      "description": "Hand-poured 100% soy wax candles infused with natural essential oils.",
+      "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "resin-crafts",
+      "name": "Resin Crafts",
+      "slug": "resin-crafts",
+      "description": "Artisanal resin home decor, coasters, trays & keepsakes.",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "customized-products",
+      "name": "Customized Products",
+      "slug": "customized-products",
+      "description": "Bespoke items personalized with your custom text, names, or colors.",
+      "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gift-sets",
+      "name": "Gift Sets",
+      "slug": "gift-sets",
+      "description": "Curated gift hampers for birthdays, anniversaries, and festivals.",
+      "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "new-arrivals",
+      "name": "New Arrivals",
+      "slug": "new-arrivals",
+      "description": "Freshly handcrafted creations just added to our studio.",
+      "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "sale",
+      "name": "Sale",
+      "slug": "sale",
+      "description": "Exclusive discounted handmade pieces available for a limited time.",
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "slug": "cozy-vanilla-amber-soy-candle",
+      "name": "Cozy Vanilla & Warm Amber Soy Candle",
+      "category": "candles",
+      "subcategory": "Jar Candles",
+      "description": "Wrap yourself in warmth with our signature Cozy Vanilla & Amber hand-poured soy wax candle. Made with 100% eco-friendly soy wax, cotton wicks, and premium phthalate-free fragrance oils.",
+      "price": 799,
+      "salePrice": 599,
+      "discountPercent": 25,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1596435707659-d89069d67566?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 22,
+      "variants": [
+        {
+          "id": "v1",
+          "name": "Standard Jar (180g)",
+          "price": 799,
+          "salePrice": 599,
+          "stock": 15
+        },
+        {
+          "id": "v2",
+          "name": "Grand Luxury Glass (300g)",
+          "price": 1199,
+          "salePrice": 949,
+          "stock": 9
+        }
+      ],
+      "dimensions": "8cm x 8cm x 9cm",
+      "weight": "180g wax weight",
+      "materials": "100% Natural Soy Wax, Lead-Free Cotton Wick, Amber Glass Jar",
+      "fragranceInfo": "Top Notes: Creamy Vanilla | Heart: Warm Amber, Honey | Base: Sandalwood, Musk",
+      "colorOptions": [
+        "Amber Amber",
+        "Matte White Jar"
+      ],
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Custom Lid Message",
+          "type": "text",
+          "required": false,
+          "helpText": "Add a custom message on the jar lid sticker (Max 25 chars)."
+        }
+      ],
+      "careInstructions": "Trim wick to 1/4 inch before each lighting. Burn for at least 2 hours on first burn for an even wax pool.",
+      "shippingInfo": "Ships within 2-3 business days across India.",
+      "tags": [
+        "Best Seller",
+        "Soy Wax",
+        "Warm Fragrance",
+        "Cozy"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": false,
+      "status": "active",
+      "createdAt": "2026-09-29T11:40:05.809Z",
+      "updatedAt": "2026-09-29T11:40:05.809Z"
+    },
+    {
+      "id": "prod-002",
+      "slug": "rose-petal-gold-leaf-resin-coasters",
+      "name": "Rose Petal & Gold Leaf Resin Coasters (Set of 4)",
+      "category": "resin-crafts",
+      "subcategory": "Home Decor",
+      "description": "Handcrafted crystal-clear epoxy resin coasters embedded with real dried red rose petals and shimmering 24k style gold leaf. Perfect for coffee tables and luxury decor gifts.",
+      "price": 1299,
+      "salePrice": 999,
+      "discountPercent": 23,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 11,
+      "variants": [
+        {
+          "id": "v1",
+          "name": "Round (Set of 4)",
+          "price": 1299,
+          "salePrice": 999,
+          "stock": 8
+        },
+        {
+          "id": "v2",
+          "name": "Hexagon (Set of 4)",
+          "price": 1399,
+          "salePrice": 1099,
+          "stock": 4
+        }
+      ],
+      "dimensions": "10cm diameter each, 0.8cm thickness",
+      "weight": "350g (Set)",
+      "materials": "High-grade Non-toxic Epoxy Resin, Natural Dried Rose Petals, Gold Flakes",
+      "colorOptions": [
+        "Ruby Red & Gold",
+        "Soft Pink & Silver"
+      ],
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Initial/Monogram Engraving",
+          "type": "text",
+          "required": false,
+          "helpText": "Add custom initials on 1 or all coasters."
+        }
+      ],
+      "careInstructions": "Wipe clean with a soft damp cloth. Avoid direct heat above 60°C.",
+      "shippingInfo": "Handcrafted on order. Ships within 3-4 days.",
+      "tags": [
+        "Resin Art",
+        "Rose Petals",
+        "Gold Foil",
+        "Coasters"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": false,
+      "status": "active",
+      "createdAt": "2026-09-29T11:40:05.809Z",
+      "updatedAt": "2026-09-29T11:40:05.809Z"
+    },
+    {
+      "id": "prod-003",
+      "slug": "moonlight-botanical-pillar-candle",
+      "name": "Moonlight Botanical Carved Pillar Candle",
+      "category": "candles",
+      "subcategory": "Pillar Candles",
+      "description": "Exquisite aesthetic pillar candle adorned with embedded dried wildflowers, lavender sprigs, and delicate gold foliage. Unscented or subtly scented to enhance your decor ambiance.",
+      "price": 899,
+      "salePrice": 899,
+      "discountPercent": 0,
+      "isSale": false,
+      "images": [
+        "https://images.unsplash.com/photo-1596435707659-d89069d67566?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 17,
+      "dimensions": "7cm x 12cm height",
+      "weight": "320g",
+      "materials": "Soy Blend Wax, Pressed Botanical Flowers, Cotton Wick",
+      "fragranceInfo": "Mild French Lavender & Chamomile",
+      "colorOptions": [
+        "Ivory White",
+        "Sage Green Tint"
+      ],
+      "careInstructions": "Place on a heat-resistant candle plate before lighting.",
+      "shippingInfo": "Ships within 2-3 business days.",
+      "tags": [
+        "Botanical",
+        "Pillar Candle",
+        "New Arrival",
+        "Aesthetic"
+      ],
+      "isFeatured": true,
+      "isBestseller": false,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-09-29T11:40:05.809Z",
+      "updatedAt": "2026-09-29T11:40:05.809Z"
+    },
+    {
+      "id": "prod-004",
+      "slug": "personalized-resin-bookmark-flower",
+      "name": "Personalized Resin Bookmark with Real Dried Flowers",
+      "category": "customized-products",
+      "subcategory": "Stationery & Keepsakes",
+      "description": "Gorgeous custom resin bookmark featuring real pressed flowers, metallic flakes, and a silky tassel. Personalize it with your name or favorite book quote!",
+      "price": 399,
+      "salePrice": 299,
+      "discountPercent": 25,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 35,
+      "variants": [
+        {
+          "id": "v1",
+          "name": "Gold Flakes + Tassel",
+          "price": 399,
+          "salePrice": 299,
+          "stock": 20
+        },
+        {
+          "id": "v2",
+          "name": "Silver Flakes + Tassel",
+          "price": 399,
+          "salePrice": 299,
+          "stock": 15
+        }
+      ],
+      "dimensions": "14cm x 2.5cm",
+      "weight": "35g",
+      "materials": "Epoxy Resin, Dried Baby's Breath & Hydrangeas, Satin Tassel",
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Name / Words on Bookmark",
+          "type": "text",
+          "required": true,
+          "helpText": "Enter name (e.g. \"Harshitha\" or \"Stay Cozy\")"
+        },
+        {
+          "id": "c2",
+          "label": "Font Style",
+          "type": "select",
+          "options": [
+            "Calligraphy Script",
+            "Minimalist Serif",
+            "Bold Sans"
+          ],
+          "required": true
+        },
+        {
+          "id": "c3",
+          "label": "Tassel Color",
+          "type": "select",
+          "options": [
+            "Cozy Beige",
+            "Pastel Pink",
+            "Emerald Green",
+            "Deep Wine"
+          ],
+          "required": true
+        }
+      ],
+      "careInstructions": "Handle gently. Do not bend excessively.",
+      "shippingInfo": "Handmade personalized item. Ships in 3 days.",
+      "tags": [
+        "Customized",
+        "Bookmark",
+        "Gift Idea",
+        "Budget Friendly"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-09-29T11:40:05.809Z",
+      "updatedAt": "2026-09-29T11:40:05.809Z"
+    },
+    {
+      "id": "prod-005",
+      "slug": "ocean-wave-resin-vanity-tray",
+      "name": "Ocean Wave Resin Vanity & Jewelry Tray",
+      "category": "resin-crafts",
+      "subcategory": "Trays & Organization",
+      "description": "A mesmerising hand-poured 3D ocean wave effect tray crafted on natural pine wood & resin. Perfect for organizing perfumes, jewelry, keys, or candles on your nightstand.",
+      "price": 1899,
+      "salePrice": 1499,
+      "discountPercent": 21,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 7,
+      "dimensions": "25cm x 15cm x 2cm",
+      "weight": "450g",
+      "materials": "Natural Solid Wood Base, UV-Resistant Epoxy Resin, Real Sea Shell Accents",
+      "colorOptions": [
+        "Deep Ocean Blue & White Foam",
+        "Emerald Beach & Sand"
+      ],
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Engraved Bottom Plate",
+          "type": "text",
+          "required": false,
+          "helpText": "Custom message/date engraved on the wooden back."
+        }
+      ],
+      "careInstructions": "Clean with damp microfiber cloth. Do not place in dishwasher.",
+      "shippingInfo": "Packed with heavy protective cushioning. Ships in 3-4 days.",
+      "tags": [
+        "Ocean Wave",
+        "Resin Tray",
+        "Luxury Decor"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": false,
+      "status": "active",
+      "createdAt": "2026-09-29T11:40:05.809Z",
+      "updatedAt": "2026-09-29T11:40:05.809Z"
+    },
+    {
+      "id": "prod-006",
+      "slug": "the-ultimate-cozy-gift-box",
+      "name": "The Ultimate Cozy Moonshine Gift Hamper",
+      "category": "gift-sets",
+      "subcategory": "Hampers",
+      "description": "The ultimate luxury gift box containing 1 Vanilla Soy Candle, 2 Rose Resin Coasters, 1 Dried Flower Bookmark, and a handwritten personalized gift card in a wooden gift crate.",
+      "price": 2499,
+      "salePrice": 1999,
+      "discountPercent": 20,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 10,
+      "dimensions": "30cm x 20cm x 12cm",
+      "weight": "1.2kg",
+      "materials": "Soy Candle, Resin Crafts, Kraft Gift Box, Silk Ribbon",
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Recipient Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "c2",
+          "label": "Handwritten Gift Card Message",
+          "type": "textarea",
+          "required": true,
+          "helpText": "We will handwrite your message on our gold foil card."
+        }
+      ],
+      "careInstructions": "Individual care instructions for each item inside the box.",
+      "shippingInfo": "Includes premium gift packaging & custom ribbon.",
+      "tags": [
+        "Gift Set",
+        "Hamper",
+        "Festival Gift",
+        "Best Seller"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-09-29T11:40:05.809Z",
+      "updatedAt": "2026-09-29T11:40:05.809Z"
+    },
+    {
+      "id": "prod-007",
+      "slug": "calming-french-lavender-soy-candle",
+      "name": "Calming French Lavender & Chamomile Soy Candle",
+      "category": "candles",
+      "subcategory": "Aromatherapy",
+      "description": "Distilled with pure French lavender and wild chamomile blossoms in natural 100% soy wax. Helps reduce stress, promote deep sleep, and create a peaceful bedroom sanctuary.",
+      "price": 699,
+      "salePrice": 549,
+      "discountPercent": 21,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1596435707659-d89069d67566?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 20,
+      "variants": [
+        {
+          "id": "v1",
+          "name": "Classic Amber Glass (180g)",
+          "price": 699,
+          "salePrice": 549,
+          "stock": 14
+        },
+        {
+          "id": "v2",
+          "name": "Large Double-Wick Glass (300g)",
+          "price": 1099,
+          "salePrice": 899,
+          "stock": 6
+        }
+      ],
+      "dimensions": "8cm x 8cm x 9cm",
+      "weight": "180g wax weight",
+      "materials": "100% Eco Soy Wax, Cotton Wick, Amber Glass",
+      "fragranceInfo": "Top: Fresh Lavender | Heart: Chamomile, Eucalyptus | Base: Cedarwood",
+      "careInstructions": "Trim wick to 1/4 inch before lighting. Burn for 2-3 hours initially.",
+      "shippingInfo": "Ships within 2 days across India.",
+      "tags": [
+        "Lavender",
+        "Aromatherapy",
+        "Sleep",
+        "Stress Relief",
+        "Best Seller"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-10-01T10:00:00Z",
+      "updatedAt": "2026-10-01T10:00:00Z"
+    },
+    {
+      "id": "prod-008",
+      "slug": "custom-resin-initial-keychain-flower",
+      "name": "Custom Resin Alphabet Keychain with Dried Flowers",
+      "category": "customized-products",
+      "subcategory": "Accessories",
+      "description": "Handmade crystal epoxy resin alphabet keychain featuring real dried baby's breath flowers, shiny gold leaf foil, and a luxury gold keyring with lobster clasp. Personalize with any letter A-Z!",
+      "price": 299,
+      "salePrice": 249,
+      "discountPercent": 17,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 40,
+      "dimensions": "4.5cm x 4cm",
+      "weight": "25g",
+      "materials": "Epoxy Resin, Natural Pressed Botanicals, 24k Style Gold Flakes, Alloy Keyring",
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Alphabet Letter (A-Z)",
+          "type": "text",
+          "required": true,
+          "helpText": "Enter 1 Letter (e.g. 'H')"
+        },
+        {
+          "id": "c2",
+          "label": "Flower Color",
+          "type": "select",
+          "options": [
+            "Pastel Pink",
+            "Sky Blue",
+            "Lavender Purple",
+            "Red Rose"
+          ],
+          "required": true
+        }
+      ],
+      "careInstructions": "Avoid dropping on hard surfaces. Wipe with microfiber cloth.",
+      "shippingInfo": "Custom made to order. Dispatched in 2-3 business days.",
+      "tags": [
+        "Keychain",
+        "Personalized",
+        "Gift Idea",
+        "Resin Art",
+        "Budget Friendly"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-10-05T12:00:00Z",
+      "updatedAt": "2026-10-05T12:00:00Z"
+    },
+    {
+      "id": "prod-009",
+      "slug": "festive-marigold-candle-gift-box",
+      "name": "Festive Blossom Diya & Soy Candle Gift Crate",
+      "category": "gift-sets",
+      "subcategory": "Festive Hampers",
+      "description": "The perfect festive & housewarming gift crate! Contains 2 Scented Soy Candles (Vanilla & Rose), 2 Resin Floral Diyas with Gold Foiling, and a handwritten festival greeting card in a luxury kraft gift box.",
+      "price": 1799,
+      "salePrice": 1399,
+      "discountPercent": 22,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 15,
+      "dimensions": "28cm x 18cm x 10cm",
+      "weight": "950g",
+      "materials": "Pure Soy Candles, Artisanal Resin Diyas, Gift Box with Ribbon",
+      "customizationFields": [
+        {
+          "id": "c1",
+          "label": "Card Message",
+          "type": "textarea",
+          "required": false,
+          "helpText": "Add custom festive wishes"
+        }
+      ],
+      "careInstructions": "Store candles away from direct sunlight.",
+      "shippingInfo": "Free Express Shipping included.",
+      "tags": [
+        "Festive Hamper",
+        "Diwali Gift",
+        "Gift Set",
+        "Handcrafted in Hyderabad"
+      ],
+      "isFeatured": true,
+      "isBestseller": true,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-10-10T14:00:00Z",
+      "updatedAt": "2026-10-10T14:00:00Z"
+    },
+    {
+      "id": "prod-010",
+      "slug": "gold-flake-resin-tea-light-holders",
+      "name": "Gold Foil Botanical Resin Tea Light Holders (Pair of 2)",
+      "category": "resin-crafts",
+      "subcategory": "Candle Accessories",
+      "description": "Handcrafted crystal clear resin tea light holders embedded with golden foil flakes and real pressed daisy petals. Includes 2 complimentary unscented soy tea lights.",
+      "price": 799,
+      "salePrice": 649,
+      "discountPercent": 19,
+      "isSale": true,
+      "images": [
+        "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "stock": 18,
+      "dimensions": "8cm diameter each",
+      "weight": "220g (Pair)",
+      "materials": "Heat-Resistant Epoxy Resin, Dried Daisy Blossoms, Gold Leaf",
+      "careInstructions": "Use standard aluminium cup tea lights inside. Wipe clean with damp cloth.",
+      "shippingInfo": "Ships within 2-3 business days.",
+      "tags": [
+        "Tea Light Holder",
+        "Resin Decor",
+        "Home Decor",
+        "Pair"
+      ],
+      "isFeatured": true,
+      "isBestseller": false,
+      "isNewArrival": true,
+      "status": "active",
+      "createdAt": "2026-10-15T09:30:00Z",
+      "updatedAt": "2026-10-15T09:30:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-001",
+      "productId": "prod-001",
+      "productName": "Cozy Vanilla & Warm Amber Soy Candle",
+      "orderId": "ORD-2026-00042",
+      "customerName": "Priya Sharma",
+      "rating": 5,
+      "comment": "The scent filled my entire living room within 15 minutes! Smells like a luxury spa. The packaging was so cute and cozy!",
+      "images": [
+        "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verifiedPurchase": true,
+      "status": "approved",
+      "isFeatured": true,
+      "createdAt": "2026-09-15T10:30:00Z"
+    },
+    {
+      "id": "rev-002",
+      "productId": "prod-002",
+      "productName": "Rose Petal & Gold Leaf Resin Coasters",
+      "orderId": "ORD-2026-00055",
+      "customerName": "Ananya Roy",
+      "rating": 5,
+      "comment": "Absolutely breathtaking coasters! Everyone who visits asks where I bought these. The gold leaf detailing is so shiny!",
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verifiedPurchase": true,
+      "status": "approved",
+      "isFeatured": true,
+      "createdAt": "2026-09-20T14:15:00Z"
+    },
+    {
+      "id": "rev-003",
+      "productId": "prod-004",
+      "productName": "Personalized Resin Bookmark with Real Dried Flowers",
+      "orderId": "ORD-2026-00078",
+      "customerName": "Siddharth V.",
+      "rating": 5,
+      "comment": "Gifted this personalized bookmark to my sister and she adored it! High quality finish and fast communication.",
+      "verifiedPurchase": true,
+      "status": "approved",
+      "isFeatured": false,
+      "createdAt": "2026-09-25T09:00:00Z"
+    }
+  ],
+  "discounts": [
+    {
+      "id": "disc-001",
+      "title": "Welcome First Order Discount",
+      "code": "FIRST10",
+      "targetType": "all",
+      "discountPercent": 10,
+      "isActive": true
+    },
+    {
+      "id": "disc-002",
+      "title": "Cozy Festive Special",
+      "code": "COZY15",
+      "targetType": "all",
+      "discountPercent": 15,
+      "isActive": true
+    }
+  ],
+  "settings": {
+    "businessName": "The Little Cozy Moonshine",
+    "tagline": "Handcrafted Candles & Artistic Resin Creations",
+    "email": "thelittlecozymoonshine@gmail.com",
+    "phone": "8341790329",
+    "whatsapp": "8341790329",
+    "instagram": "https://www.instagram.com/thelittlecozymoonshine",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "address": "Banjara Hills, Hyderabad, Telangana 500034, India",
+    "freeShippingThreshold": 1000,
+    "defaultShippingFee": 70
+  }
+}
