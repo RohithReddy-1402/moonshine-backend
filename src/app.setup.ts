@@ -30,9 +30,13 @@ export function configureApp(app: NestExpressApplication): void {
   app.useBodyParser('json', { limit: '1mb' });
   app.useBodyParser('urlencoded', { limit: '1mb', extended: true });
 
-  const origins = config.get('CORS_ORIGINS');
+  const configured = config.get('CORS_ORIGINS');
+  // The storefront's own origin (and its www/apex twin) must always be allowed, even if CORS_ORIGINS omits it.
+  const storefront = new URL(config.get('STOREFRONT_URL'));
+  const twin = storefront.hostname.startsWith('www.') ? storefront.hostname.slice(4) : `www.${storefront.hostname}`;
+  const origins = [...new Set([...configured, storefront.origin, `${storefront.protocol}//${twin}${storefront.port ? `:${storefront.port}` : ''}`])];
   app.enableCors({
-    origin: origins.length ? origins : config.isProduction ? false : true,
+    origin: configured.length || config.isProduction ? origins : true,
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization', 'X-Request-Id'],
