@@ -21,7 +21,7 @@ export const envSchema = z
     PORT: z.coerce.number().int().positive().default(4000),
     API_PREFIX: z.string().default('api/v1'),
     PUBLIC_BASE_URL: z.string().url().default('http://localhost:4000'),
-    STOREFRONT_URL: z.string().url().default('http://localhost:3000'),
+    STOREFRONT_URL: z.string().url().default('https://www.moonshinestudio.in'),
     CORS_ORIGINS: csv,
     TRUST_PROXY: z.coerce.number().int().min(0).default(1),
     LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace']).default('info'),
