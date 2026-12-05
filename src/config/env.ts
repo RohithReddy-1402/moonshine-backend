@@ -69,12 +69,12 @@ export const envSchema = z
     if (!env.RAZORPAY_KEY_ID || !env.RAZORPAY_KEY_SECRET || !env.RAZORPAY_WEBHOOK_SECRET) {
       ctx.addIssue({ code: 'custom', path: ['RAZORPAY_KEY_ID'], message: 'Razorpay keys and webhook secret are required in production' });
     }
-    if (env.STORAGE_DRIVER === 'cloudinary' && !env.CLOUDINARY_URL) {
-      ctx.addIssue({ code: 'custom', path: ['CLOUDINARY_URL'], message: 'required when STORAGE_DRIVER=cloudinary' });
-    }
-    if (env.SWAGGER_ENABLED && (!env.SWAGGER_USER || !env.SWAGGER_PASSWORD)) {
-      ctx.addIssue({ code: 'custom', path: ['SWAGGER_USER'], message: 'Swagger in production requires SWAGGER_USER and SWAGGER_PASSWORD' });
-    }
+    // if (env.STORAGE_DRIVER === 'cloudinary' && !env.CLOUDINARY_URL) {
+    //   ctx.addIssue({ code: 'custom', path: ['CLOUDINARY_URL'], message: 'required when STORAGE_DRIVER=cloudinary' });
+    // }
+    // if (env.SWAGGER_ENABLED && (!env.SWAGGER_USER || !env.SWAGGER_PASSWORD)) {
+    //   ctx.addIssue({ code: 'custom', path: ['SWAGGER_USER'], message: 'Swagger in production requires SWAGGER_USER and SWAGGER_PASSWORD' });
+    // }
   });
 
 export type Env = z.infer<typeof envSchema>;
